@@ -1,1 +1,15 @@
-WP3 materials.
+# WP3: Technical Approach for AI-Ready Data
+
+## Overview
+[Add overview of WP2]
+
+## Current Activities
+- [Activity 1]
+- [Activity 2]
+
+## Resources
+- [Link 1]
+- [Link 2]
+
+## Notes
+[Team members can add notes here]
